@@ -1,0 +1,39 @@
+ANADOLU UFUK BANKASI A.Ş. (AUB)
+KURGUSAL BANKA İÇ POLİTİKASI — RAG EĞİTİM / TEST VERİSİ
+
+Doküman: Mevduat Hesabı Açılış ve Aktivasyon Prosedürü
+Doküman Kodu: ACC-011
+Sürüm: 1.0 (doküman içindeki özel sürüm hükümleri saklıdır)
+Yürürlük Tarihi: 01.01.2026
+Doküman Sahibi: Mevduat Operasyonları
+Sınıflandırma: Kurum İçi
+Coğrafi bağlam: Türkiye
+Durum: Kurgusal eğitim senaryosu
+
+ÖNEMLİ UYARI
+Bu doküman ve içindeki kurum, politika, eşik, süre, onay matrisi ve senaryolar tamamen kurgusaldır. Gerçek bir banka tarafından yayımlanmamıştır; BDDK, MASAK, TCMB veya başka bir kamu otoritesinin mevzuatı değildir. Gerçek mevzuat tavsiyesi veya hukuki görüş olarak kullanılamaz. Sayısal eşikler yalnızca RAG testinde bilgi getirme, karşılaştırma, tarihsel sürüm ve muhakeme performansını ölçmek için üretilmiştir.
+
+1. Hesap açılış koşulları
+Hesap açılışı için KYC-001 doğrulaması tamamlanmış olmalıdır. Müşteri risk sınıfı belirlenmeden hesap tam işlevli hale getirilemez.
+
+2. Hesap durumları
+Taslak: başvuru kaydı var, müşteri ilişkisi aktif değil.
+Beklemede: belge veya manuel inceleme bekliyor.
+Aktif-kısıtlı: hesap açılmıştır ancak belirli işlemler kapalıdır.
+Aktif: izin verilen tüm ürün ve işlemler kullanılabilir.
+Kapalı: hesap hareketi yapılamaz; kayıtlar DATA-010'a göre saklanır.
+
+3. Aktivasyon
+Bireysel hesapta kimlik doğrulama ve telefon teyidi gerekir. Tüzel hesapta temsil yetkisi doğrulanmadan imza yetkilisi işlem yapamaz.
+İlk para yatırma işlemi hesabı tek başına aktif statüye taşımaz.
+
+4. Kısıtlar
+KYC eksikse hesap taslak veya beklemede kalır. Yaptırım eşleşmesi varsa SAN-014 süreci tamamlanmadan hesap aktive edilmez. Şüpheli işlem incelemesi, tek başına hesap kapatma kararı değildir.
+
+5. Senaryo
+Müşteri şubede hesabı açtırmış ancak kimlik belgesi doğrulaması tamamlanmamıştır. Hesap beklemede kalır; para yatırma ve transfer fonksiyonları açılmaz.
+
+6. İlgili dokümanlar
+KYC-001, SAN-014, AML-002, DATA-010.
+
+DOKÜMAN SONU

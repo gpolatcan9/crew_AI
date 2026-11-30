@@ -1,0 +1,37 @@
+ANADOLU UFUK BANKASI A.Ş. (AUB)
+KURGUSAL BANKA İÇ POLİTİKASI — RAG EĞİTİM / TEST VERİSİ
+
+Doküman: Terörün Finansmanının Önlenmesi ve Yüksek Riskli İşlem Kontrolü
+Doküman Kodu: CTF-003
+Sürüm: 1.0 (doküman içindeki özel sürüm hükümleri saklıdır)
+Yürürlük Tarihi: 01.01.2026
+Doküman Sahibi: Uyum Direktörlüğü
+Sınıflandırma: Kurum İçi
+Coğrafi bağlam: Türkiye
+Durum: Kurgusal eğitim senaryosu
+
+ÖNEMLİ UYARI
+Bu doküman ve içindeki kurum, politika, eşik, süre, onay matrisi ve senaryolar tamamen kurgusaldır. Gerçek bir banka tarafından yayımlanmamıştır; BDDK, MASAK, TCMB veya başka bir kamu otoritesinin mevzuatı değildir. Gerçek mevzuat tavsiyesi veya hukuki görüş olarak kullanılamaz. Sayısal eşikler yalnızca RAG testinde bilgi getirme, karşılaştırma, tarihsel sürüm ve muhakeme performansını ölçmek için üretilmiştir.
+
+1. Kapsam
+Politika; müşteri, lehtar, aracı ve işlem taraflarının terörün finansmanı riski açısından taranmasını ve şüpheli eşleşmelerin ele alınmasını düzenler.
+
+2. Tarama noktaları
+Müşteri kabulünde, müşteri bilgilerindeki değişiklikte, her dış transfer öncesinde ve günlük müşteri portföyü taramasında isim taraması yapılır. Tarama; ad, soyad, alternatif yazım, doğum tarihi, ülke ve mevcutsa kimlik numarası alanlarını kullanır.
+
+3. Eşleşme yönetimi
+3.1. İsim benzerliği skoru 0,90 ve üzerindeyse işlem geçici beklemeye alınır ve uzman incelemesi açılır.
+3.2. 0,75-0,89 aralığındaki eşleşmeler, doğum tarihi veya ülke gibi ikinci tanımlayıcılarla karşılaştırılır.
+3.3. 0,75 altındaki skorlar otomatik olarak temiz kabul edilebilir; ancak ek risk göstergesi varsa manuel inceleme yapılır.
+3.4. Gerçek eşleşme kararı yalnızca isim benzerliğine dayandırılamaz. Yanlış pozitif eşleşme, farklı doğum tarihi veya doğrulanmış kimlik bilgisiyle gerekçelendirilerek kapatılır.
+
+4. İşlem kısıtı
+Gerçek eşleşme şüphesi giderilene kadar transfer serbest bırakılmaz. Kısıtın kaldırılması Uyum Kıdemli Uzmanı ve Uyum Müdürünün çift onayına tabidir. Müşteriye incelemenin hassas ayrıntıları açıklanmaz.
+
+5. Senaryo
+Lehtar adı tarama listesinde yer alan kişiyle benzer, ancak doğum tarihi ve ülke bilgisi farklıdır. Skor 0,86 olduğundan transfer beklemeye alınır; uzman ikinci tanımlayıcıları doğrular ve yanlış pozitif kararı verirse gerekçeli kayıtla serbest bırakır.
+
+6. İlgili dokümanlar
+SAN-014, WIRE-013, KYC-001 ve SAR-015.
+
+DOKÜMAN SONU

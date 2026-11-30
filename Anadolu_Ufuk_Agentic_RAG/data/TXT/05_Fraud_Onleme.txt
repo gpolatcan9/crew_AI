@@ -1,0 +1,39 @@
+ANADOLU UFUK BANKASI A.Ş. (AUB)
+KURGUSAL BANKA İÇ POLİTİKASI — RAG EĞİTİM / TEST VERİSİ
+
+Doküman: Kart ve Dijital Kanal Dolandırıcılık Önleme Politikası
+Doküman Kodu: FRAUD-005
+Sürüm: 1.0 (doküman içindeki özel sürüm hükümleri saklıdır)
+Yürürlük Tarihi: 01.01.2026
+Doküman Sahibi: Dolandırıcılık Risk Yönetimi
+Sınıflandırma: Kurum İçi
+Coğrafi bağlam: Türkiye
+Durum: Kurgusal eğitim senaryosu
+
+ÖNEMLİ UYARI
+Bu doküman ve içindeki kurum, politika, eşik, süre, onay matrisi ve senaryolar tamamen kurgusaldır. Gerçek bir banka tarafından yayımlanmamıştır; BDDK, MASAK, TCMB veya başka bir kamu otoritesinin mevzuatı değildir. Gerçek mevzuat tavsiyesi veya hukuki görüş olarak kullanılamaz. Sayısal eşikler yalnızca RAG testinde bilgi getirme, karşılaştırma, tarihsel sürüm ve muhakeme performansını ölçmek için üretilmiştir.
+
+1. Kapsam
+Kartlı ödeme, mobil bankacılık, internet şubesi ve dijital cüzdan işlemlerindeki dolandırıcılık risklerini kapsar.
+
+2. Risk puanı
+AUB risk motoru 0-100 arası puan üretir. 0-39 düşük, 40-69 orta, 70-84 yüksek, 85-100 kritik risk bandıdır.
+Düşük risk işlemi normal akışta onaylanabilir. Orta riskte ek doğrulama istenir. Yüksek riskte işlem geçici bekletilir ve müşteri doğrulaması yapılır. Kritik riskte işlem reddedilir; hesap kısıtı için ayrı inceleme gerekir.
+
+3. Güçlü doğrulama tetikleyicileri
+Yeni cihazdan giriş, SIM değişikliği sonrası 24 saat, yeni alıcıya ilk transfer, kısa sürede farklı şehirlerden oturum ve olağandışı cihaz parmak izi ek doğrulama tetikler.
+Yeni cihaz tek başına dolandırıcılık kanıtı değildir.
+
+4. Müşteri itirazı
+Müşteri yetkisiz işlem bildirdiğinde kart güvenlik ekibi 15 dakika içinde kartı geçici olarak korumaya almayı hedefler. İnceleme dosyası işlem kimliği, cihaz, IP, doğrulama yöntemi ve müşteri beyanını içermelidir. Bu süre kurum içi hedeftir.
+
+5. İstisna
+Müşterinin önceden kayıtlı seyahat bildirimi varsa coğrafi anomali puanı düşürülebilir; ancak yeni cihaz veya SIM değişikliği kontrolü otomatik olarak kaldırılmaz.
+
+6. Senaryo
+Müşteri yeni telefondan giriş yapar ve 10 dakika içinde yeni alıcıya 75.000 TL göndermek ister. Risk puanı 72'dir. İşlem bekletilir, ek doğrulama ve müşteri teyidi tamamlanmadan serbest bırakılmaz.
+
+7. İlgili dokümanlar
+TM-004, CARD-016, WIRE-013 ve CYBER-019.
+
+DOKÜMAN SONU

@@ -1,0 +1,38 @@
+ANADOLU UFUK BANKASI A.Ş. (AUB)
+KURGUSAL BANKA İÇ POLİTİKASI — RAG EĞİTİM / TEST VERİSİ
+
+Doküman: Müşteri Tanıma ve Kimlik Doğrulama Politikası
+Doküman Kodu: KYC-001
+Sürüm: 1.0 (doküman içindeki özel sürüm hükümleri saklıdır)
+Yürürlük Tarihi: 01.01.2026
+Doküman Sahibi: Uyum Direktörlüğü
+Sınıflandırma: Kurum İçi
+Coğrafi bağlam: Türkiye
+Durum: Kurgusal eğitim senaryosu
+
+ÖNEMLİ UYARI
+Bu doküman ve içindeki kurum, politika, eşik, süre, onay matrisi ve senaryolar tamamen kurgusaldır. Gerçek bir banka tarafından yayımlanmamıştır; BDDK, MASAK, TCMB veya başka bir kamu otoritesinin mevzuatı değildir. Gerçek mevzuat tavsiyesi veya hukuki görüş olarak kullanılamaz. Sayısal eşikler yalnızca RAG testinde bilgi getirme, karşılaştırma, tarihsel sürüm ve muhakeme performansını ölçmek için üretilmiştir.
+
+1. Amaç ve kapsam
+Bu politika, Anadolu Ufuk Bankası A.Ş. (AUB) nezdinde bireysel, ticari ve dijital müşteri ilişkisi kurulurken uygulanacak kurum içi müşteri tanıma kontrollerini tanımlar. Şube, mobil uygulama, internet şubesi ve uzaktan müşteri edinim kanallarını kapsar.
+
+2. Temel kurallar
+2.1. Bireysel müşteride ad-soyad, doğum tarihi, uyruk, kimlik belgesi türü/numarası, iletişim adresi ve doğrulanmış telefon numarası alınır. Kimlik belgesi geçerliliği ve belge üzerindeki fotoğraf-canlı kişi eşleşmesi kontrol edilir.
+2.2. Uzaktan edinimde canlılık kontrolü, belge OCR kontrolü ve yüz eşleştirme birlikte uygulanır. Yüz eşleşme skoru 0,82'nin altındaysa otomatik ret verilmez; başvuru manuel incelemeye gönderilir.
+2.3. Tüzel müşteride ticaret unvanı, vergi kimlik numarası, merkez adresi, faaliyet konusu, yetkili temsilciler ve nihai faydalanıcı bilgileri toplanır. Nihai faydalanıcı tespitinde doğrudan veya dolaylı %25 ve üzeri sahiplik kontrol eşiği kullanılır. Bu eşik, kurum içi risk sınıflandırma parametresidir; kanuni eşik olarak yorumlanamaz.
+2.4. Kimlik veya temsil yetkisi doğrulanamayan müşteri için hesap aktif hale getirilemez.
+2.5. Müşteri profili; düşük, orta veya yüksek risk olarak sınıflandırılır. Yüksek riskli müşteri onayı Uyum Müdürü seviyesinde verilir.
+
+3. Güncelleme periyotları
+Düşük risk: 36 ayda bir; orta risk: 24 ayda bir; yüksek risk: 12 ayda bir. Kimlik belgesi süresinin dolması, ortaklık yapısının değişmesi, olağandışı işlem veya yaptırım eşleşmesi halinde dönem beklenmeden güncelleme yapılır.
+
+4. İstisnalar
+Teknik kesinti sırasında başvuru kaydı taslak olarak saklanabilir; ancak kimlik doğrulaması tamamlanmadan para yatırma, transfer veya kart aktivasyonu yapılamaz. Acil durum istisnası yalnızca Uyum Direktörü ve Operasyon Direktörünün çift onayıyla, en fazla 24 saatlik kısıtlı inceleme kaydı açılmasına izin verir; bu kayıt işlem hesabı değildir.
+
+5. Senaryo
+Mobil kanaldan başvuran kişinin yüz eşleşme skoru 0,79'dur. Sistem başvuruyu otomatik reddetmek yerine manuel incelemeye yönlendirir. İnceleme tamamlanmadan müşteri hesabı aktifleşmez.
+
+6. İlgili dokümanlar
+AML-002, SAN-014, ACC-011 ve DATA-009.
+
+DOKÜMAN SONU

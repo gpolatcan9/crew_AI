@@ -1,0 +1,35 @@
+ANADOLU UFUK BANKASI A.Ş. (AUB)
+KURGUSAL BANKA İÇ POLİTİKASI — RAG EĞİTİM / TEST VERİSİ
+
+Doküman: Hesap Kapatma ve Müşteri İlişkisi Sonlandırma Prosedürü
+Doküman Kodu: ACC-012
+Sürüm: 1.0 (doküman içindeki özel sürüm hükümleri saklıdır)
+Yürürlük Tarihi: 01.01.2026
+Doküman Sahibi: Mevduat Operasyonları
+Sınıflandırma: Kurum İçi
+Coğrafi bağlam: Türkiye
+Durum: Kurgusal eğitim senaryosu
+
+ÖNEMLİ UYARI
+Bu doküman ve içindeki kurum, politika, eşik, süre, onay matrisi ve senaryolar tamamen kurgusaldır. Gerçek bir banka tarafından yayımlanmamıştır; BDDK, MASAK, TCMB veya başka bir kamu otoritesinin mevzuatı değildir. Gerçek mevzuat tavsiyesi veya hukuki görüş olarak kullanılamaz. Sayısal eşikler yalnızca RAG testinde bilgi getirme, karşılaştırma, tarihsel sürüm ve muhakeme performansını ölçmek için üretilmiştir.
+
+1. Kapatma talebi
+Müşteri kimliği ve talep yetkisi doğrulanır. Ortak hesaplarda tüm gerekli hesap sahiplerinin onayı aranır. Tüzel hesaplarda yetkili temsilci kontrol edilir.
+
+2. Ön kontroller
+Bekleyen kart provizyonu, otomatik ödeme, bloke, haciz/tedbir kaydı, eksi bakiye, açık kredi ve bekleyen transfer kontrol edilir. Açık kredi bulunması her durumda mevduat hesabının kapatılmasını engellemez; kredi tahsilat hesabı veya sözleşmesel bağlantı ayrıca incelenir.
+
+3. Kapatma kararı
+Engel bulunmuyorsa bakiye müşterinin doğrulanmış başka hesabına aktarılır veya uygun yöntemle ödenir. Açık bloke veya hukuki tedbir varsa ilgili tutar üzerinde işlem yapılmaz; Hukuk ve Operasyon birlikte değerlendirir.
+Kapatma talebi 2 iş günü içinde sonuçlandırılır; karmaşık hukuki inceleme gereken dosyalarda müşteriye durum bilgisi verilir.
+
+4. Kayıt
+Hesap kapandıktan sonra kayıtlar DATA-010 saklama çizelgesine göre korunur. Hesabın kapatılması, geçmiş işlem kayıtlarının silinmesi anlamına gelmez.
+
+5. Senaryo
+Müşterinin hesabında 20.000 TL bakiye ve 5.000 TL bloke vardır. Blokeli tutar serbest bakiye gibi müşteriye ödenemez. Kalan 15.000 TL, başka engel yoksa aktarılabilir.
+
+6. İlgili dokümanlar
+KYC-001, DATA-010, COMPLAINT-017.
+
+DOKÜMAN SONU

@@ -1,0 +1,38 @@
+ANADOLU UFUK BANKASI A.Ş. (AUB)
+KURGUSAL BANKA İÇ POLİTİKASI — RAG EĞİTİM / TEST VERİSİ
+
+Doküman: Banka Kartı ve Kredi Kartı İşlem İtirazları Politikası
+Doküman Kodu: CARD-016
+Sürüm: 1.0 (doküman içindeki özel sürüm hükümleri saklıdır)
+Yürürlük Tarihi: 01.01.2026
+Doküman Sahibi: Kartlı Ödeme Operasyonları
+Sınıflandırma: Kurum İçi
+Coğrafi bağlam: Türkiye
+Durum: Kurgusal eğitim senaryosu
+
+ÖNEMLİ UYARI
+Bu doküman ve içindeki kurum, politika, eşik, süre, onay matrisi ve senaryolar tamamen kurgusaldır. Gerçek bir banka tarafından yayımlanmamıştır; BDDK, MASAK, TCMB veya başka bir kamu otoritesinin mevzuatı değildir. Gerçek mevzuat tavsiyesi veya hukuki görüş olarak kullanılamaz. Sayısal eşikler yalnızca RAG testinde bilgi getirme, karşılaştırma, tarihsel sürüm ve muhakeme performansını ölçmek için üretilmiştir.
+
+1. Kapsam
+Kart başvurusu, aktivasyon, kayıp/çalıntı, yetkisiz işlem bildirimi, işlem itirazı ve kart yenileme süreçlerini kapsar.
+
+2. Kart güvenliği
+Kart tesliminden önce kimlik ve teslimat adresi doğrulanır. Kart aktivasyonu kayıtlı müşteri kanalı üzerinden yapılır. PIN ve güvenlik kodu çalışanlar tarafından talep edilemez veya kaydedilemez.
+
+3. Yetkisiz işlem bildirimi
+Müşteri bildiriminde kart derhal geçici olarak kapatılır veya ilgili dijital token devre dışı bırakılır. İşlem itiraz kaydı en geç 1 iş günü içinde oluşturulur. Bu süre AUB operasyon hedefidir.
+İnceleme; işlem zamanı, işyeri, cihaz, doğrulama yöntemi, 3D doğrulama sonucu ve müşteri beyanını içerir.
+
+4. Geçici alacak
+İtiraz tutarı 2.000 TL altındaysa ve ilk incelemede bariz müşteri lehine kanıt varsa Kart Operasyon Müdürü geçici alacak değerlendirmesi yapabilir. 2.000 TL ve üzerindeki tutarlarda Risk ve Hukuk görüşü gerekir. Geçici alacak nihai itiraz kabulü değildir.
+
+5. İstisna
+Müşteri işlemi kendisinin yaptığını sonradan doğrularsa itiraz geri çekilir; kayıt silinmez, durum güncellenir.
+
+6. Senaryo
+Müşteri 1.500 TL tutarında tanımadığı internet alışverişini bildirir. Kart kapatılır, vaka açılır. Geçici alacak otomatik değildir; ilk kanıt ve yönetici onayı değerlendirilir.
+
+7. İlgili dokümanlar
+FRAUD-005, COMPLAINT-017, DATA-010.
+
+DOKÜMAN SONU

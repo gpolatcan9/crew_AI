@@ -1,0 +1,36 @@
+ANADOLU UFUK BANKASI A.Ş. (AUB)
+KURGUSAL BANKA İÇ POLİTİKASI — RAG EĞİTİM / TEST VERİSİ
+
+Doküman: Kredi Riski Sınıflandırma ve Limit Politikası
+Doküman Kodu: CR-006
+Sürüm: 1.0 (doküman içindeki özel sürüm hükümleri saklıdır)
+Yürürlük Tarihi: 01.01.2026
+Doküman Sahibi: Kredi Risk Yönetimi
+Sınıflandırma: Kurum İçi
+Coğrafi bağlam: Türkiye
+Durum: Kurgusal eğitim senaryosu
+
+ÖNEMLİ UYARI
+Bu doküman ve içindeki kurum, politika, eşik, süre, onay matrisi ve senaryolar tamamen kurgusaldır. Gerçek bir banka tarafından yayımlanmamıştır; BDDK, MASAK, TCMB veya başka bir kamu otoritesinin mevzuatı değildir. Gerçek mevzuat tavsiyesi veya hukuki görüş olarak kullanılamaz. Sayısal eşikler yalnızca RAG testinde bilgi getirme, karşılaştırma, tarihsel sürüm ve muhakeme performansını ölçmek için üretilmiştir.
+
+1. Amaç
+Bireysel ve ticari kredi portföyünde borçlunun geri ödeme kapasitesini değerlendirmek için kurum içi çerçeveyi tanımlar.
+
+2. Bireysel değerlendirme
+Borç/gelir oranı (BDO) = aylık toplam borç taksitleri / doğrulanmış aylık net gelir.
+BDO %35'e kadar düşük risk, %35 üzeri-%50 dahil orta risk, %50 üzeri yüksek risk kabul edilir. BDO %65'i aşarsa standart bireysel kredi başvurusu reddedilir. İstisna yalnızca teminatlı ürünlerde Kredi Tahsis Komitesi onayıyla mümkündür.
+Kredi skoru tek başına karar gerekçesi olamaz; gelir, mevcut borç, ödeme geçmişi ve istihdam istikrarı birlikte değerlendirilir.
+
+3. Ticari müşteriler
+Borç servisi karşılama oranı (DSCR) 1,20'nin altındaysa yeni limit tahsisi için ek teminat veya yeniden yapılandırma planı gerekir. DSCR 1,00'ın altındaysa yeni kullandırım durdurulur.
+
+4. İzleme
+Gecikme 30 günü aşarsa erken uyarı listesine; 90 günü aşarsa sorunlu alacak değerlendirmesine alınır. Bu sınıflar kurum içi portföy izleme kategorileridir.
+
+5. Senaryo
+Net aylık geliri 80.000 TL, aylık borç taksiti 42.000 TL olan müşterinin BDO'su %52,5'tir. Yüksek risk bandındadır ancak %65 ret eşiğini aşmadığından otomatik ret yerine detaylı değerlendirme yapılır.
+
+6. İlgili dokümanlar
+LOAN-007, RATE-008, DATA-009 ve OPS-018.
+
+DOKÜMAN SONU

@@ -1,0 +1,38 @@
+ANADOLU UFUK BANKASI A.Ş. (AUB)
+KURGUSAL BANKA İÇ POLİTİKASI — RAG EĞİTİM / TEST VERİSİ
+
+Doküman: Yurtiçi ve Uluslararası Para Transferleri Politikası
+Doküman Kodu: WIRE-013
+Sürüm: 1.0 (doküman içindeki özel sürüm hükümleri saklıdır)
+Yürürlük Tarihi: 01.01.2026
+Doküman Sahibi: Ödeme Operasyonları
+Sınıflandırma: Kurum İçi
+Coğrafi bağlam: Türkiye
+Durum: Kurgusal eğitim senaryosu
+
+ÖNEMLİ UYARI
+Bu doküman ve içindeki kurum, politika, eşik, süre, onay matrisi ve senaryolar tamamen kurgusaldır. Gerçek bir banka tarafından yayımlanmamıştır; BDDK, MASAK, TCMB veya başka bir kamu otoritesinin mevzuatı değildir. Gerçek mevzuat tavsiyesi veya hukuki görüş olarak kullanılamaz. Sayısal eşikler yalnızca RAG testinde bilgi getirme, karşılaştırma, tarihsel sürüm ve muhakeme performansını ölçmek için üretilmiştir.
+
+1. Kapsam
+EFT, FAST benzeri anlık transfer, havale ve uluslararası transferler için AUB iç kontrol kurallarını belirler. Sistem ve kanal limitleri ürün bazında ayrıca yayımlanır.
+
+2. Müşteri limitleri
+Standart bireysel müşteri için günlük toplam dijital transfer limiti 200.000 TL; premium bireysel müşteri için 500.000 TL; ticari müşteri için 2.000.000 TL'dir. Yeni müşteride ilk 7 gün limitler standart limitin %25'iyle sınırlandırılır.
+Limit artışı talebi güçlü müşteri doğrulaması ve Operasyon onayı gerektirir.
+
+3. Kontroller
+Yeni alıcıya 100.000 TL üzeri transfer TM-004 alarmına konu olabilir. Yaptırım taraması SAN-014 uyarınca yapılır. Risk puanı FRAUD-005'e göre yüksekse transfer bekletilir.
+
+4. Uluslararası transfer
+Gönderici, lehtar, banka, ülke, para birimi ve transfer amacı alanları eksiksiz olmalıdır. Eksik veya tutarsız bilgi varsa transfer manuel incelemeye alınır. Muhabir banka ek bilgi talep ederse dosya tamamlanmadan işlem sonuçlandırılmaz.
+
+5. İstisna
+Ticari müşterinin bordro toplu ödemesi, kayıtlı ödeme dosyası ve çift yetkili onay ile günlük limitin üzerinde işlenebilir. Bu istisna yaptırım, dolandırıcılık ve AML kontrollerini kaldırmaz.
+
+6. Senaryo
+Yeni açılan standart bireysel müşteri 40.000 TL transfer yapmak ister. İlk 7 gün limiti 200.000 TL'nin %25'i, yani 50.000 TL'dir. Tutar limit içindedir; diğer risk kontrolleri yine uygulanır.
+
+7. İlgili dokümanlar
+SAN-014, FRAUD-005, TM-004, CTF-003.
+
+DOKÜMAN SONU

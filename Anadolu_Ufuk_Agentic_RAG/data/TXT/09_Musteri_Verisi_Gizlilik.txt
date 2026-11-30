@@ -1,0 +1,37 @@
+ANADOLU UFUK BANKASI A.Ş. (AUB)
+KURGUSAL BANKA İÇ POLİTİKASI — RAG EĞİTİM / TEST VERİSİ
+
+Doküman: Müşteri Verisi Gizliliği ve Erişim Politikası
+Doküman Kodu: DATA-009
+Sürüm: 1.0 (doküman içindeki özel sürüm hükümleri saklıdır)
+Yürürlük Tarihi: 01.01.2026
+Doküman Sahibi: Bilgi Güvenliği ve Veri Yönetişimi
+Sınıflandırma: Kurum İçi
+Coğrafi bağlam: Türkiye
+Durum: Kurgusal eğitim senaryosu
+
+ÖNEMLİ UYARI
+Bu doküman ve içindeki kurum, politika, eşik, süre, onay matrisi ve senaryolar tamamen kurgusaldır. Gerçek bir banka tarafından yayımlanmamıştır; BDDK, MASAK, TCMB veya başka bir kamu otoritesinin mevzuatı değildir. Gerçek mevzuat tavsiyesi veya hukuki görüş olarak kullanılamaz. Sayısal eşikler yalnızca RAG testinde bilgi getirme, karşılaştırma, tarihsel sürüm ve muhakeme performansını ölçmek için üretilmiştir.
+
+1. Veri sınıfları
+Kamuya açık, kurum içi, gizli ve çok gizli. Kimlik numarası, hesap numarası, bakiye, işlem geçmişi ve kimlik doğrulama verileri gizli veya çok gizli sınıfta değerlendirilir.
+
+2. Erişim ilkeleri
+Erişim görev gereği bilme ve en az ayrıcalık ilkesiyle verilir. Çağrı merkezi personeli tam kart numarası ve güvenlik kodunu görüntüleyemez. Analistlere mümkün olduğunda maskeleştirilmiş veri sunulur. Üretim verisine erişim için yönetici ve veri sahibi onayı gerekir.
+
+3. Paylaşım
+Müşteri verisi e-posta ekiyle kişisel adreslere gönderilemez. Harici tedarikçiye aktarım için sözleşme, amaç, veri minimizasyonu ve Bilgi Güvenliği onayı gerekir. Test ortamında gerçek müşteri verisi yerine sentetik veya geri döndürülemez biçimde anonimleştirilmiş veri kullanılır.
+
+4. Saklama ve silme
+İş ihtiyacı sona erdiğinde veri sahibi birim silme veya anonimleştirme talebi açar. Yasal saklama yükümlülüğü veya hukuki muhafaza varsa silme durdurulur ve gerekçe kaydedilir. Kesin saklama süreleri DATA-010'da tanımlanır.
+
+5. Olay bildirimi
+Yetkisiz erişim şüphesinde çalışan 30 dakika içinde Siber Olay Masasına bildirim açar. Bu kurum içi bildirim hedefidir; dış mercilere bildirim süresi olarak yorumlanamaz.
+
+6. Senaryo
+Analist, üretim tablosunu kişisel e-posta adresine göndermek ister. İşlem yasaktır. Veri maskeleştirilmiş kurumsal analiz alanına alınmalı ve erişim onayı kaydedilmelidir.
+
+7. İlgili dokümanlar
+DATA-010, CYBER-019, KYC-001 ve OPS-018.
+
+DOKÜMAN SONU

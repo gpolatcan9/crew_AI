@@ -1,0 +1,40 @@
+ANADOLU UFUK BANKASI A.Ş. (AUB)
+KURGUSAL BANKA İÇ POLİTİKASI — RAG EĞİTİM / TEST VERİSİ
+
+Doküman: Kara Para Aklamanın Önlenmesi İç Kontrol Politikası
+Doküman Kodu: AML-002
+Sürüm: 1.0 (doküman içindeki özel sürüm hükümleri saklıdır)
+Yürürlük Tarihi: 01.01.2026
+Doküman Sahibi: Uyum Direktörlüğü
+Sınıflandırma: Kurum İçi
+Coğrafi bağlam: Türkiye
+Durum: Kurgusal eğitim senaryosu
+
+ÖNEMLİ UYARI
+Bu doküman ve içindeki kurum, politika, eşik, süre, onay matrisi ve senaryolar tamamen kurgusaldır. Gerçek bir banka tarafından yayımlanmamıştır; BDDK, MASAK, TCMB veya başka bir kamu otoritesinin mevzuatı değildir. Gerçek mevzuat tavsiyesi veya hukuki görüş olarak kullanılamaz. Sayısal eşikler yalnızca RAG testinde bilgi getirme, karşılaştırma, tarihsel sürüm ve muhakeme performansını ölçmek için üretilmiştir.
+
+1. Amaç
+Bu belge, AUB'nin müşteri ve işlem kaynaklı kara para aklama risklerini kurum içinde tanımlama, sınıflandırma ve azaltma yaklaşımını belirler. Bu metin kurgusal bir banka iç politikasıdır; yürürlükteki mevzuatın yerine geçmez.
+
+2. Müşteri risk sınıfları
+Düşük risk: basit ürün kullanan, şeffaf gelir kaynağı bulunan ve düşük hacimli müşteri.
+Orta risk: düzenli uluslararası transfer yapan veya nakit yoğun sektörde çalışan müşteri.
+Yüksek risk: karmaşık ortaklık yapısı, açıklanamayan servet kaynağı, yüksek riskli coğrafya göstergesi veya olumsuz medya sinyali bulunan müşteri.
+Birden fazla gösterge varsa en yüksek risk seviyesi uygulanır.
+
+3. Kontroller
+3.1. Yüksek riskli müşteri için gelir/servet kaynağı belgesi alınır ve Uyum Müdürü onayı gerekir.
+3.2. Nakit yatırma toplamı 24 saat içinde 250.000 TL'yi aşarsa işlem izleme alarmı üretilir. Bu tutar otomatik suç veya otomatik bildirim eşiği değildir; yalnızca AUB alarm parametresidir.
+3.3. Aynı müşterinin ilişkili hesapları üzerinden 7 gün içinde toplam 600.000 TL'yi aşan, ekonomik amacı belirsiz transfer zinciri manuel incelemeye alınır.
+3.4. Alarm, tek başına müşterinin suç işlediği anlamına gelmez. İncelemeci müşteri profili, işlem amacı, karşı taraf ve geçmiş davranışı birlikte değerlendirir.
+
+4. Karar ve kayıt
+İnceleme sonucu gerekçeli biçimde kaydedilir: açıklama yeterli, ek belge gerekli, işlem kısıtı önerildi veya şüpheli faaliyet değerlendirmesine sevk edildi. Kayıtlar AML dosya kodu ile saklanır.
+
+5. Senaryo
+Müşteri üç farklı şubeden aynı gün 90.000 TL, 85.000 TL ve 95.000 TL yatırır. Toplam 270.000 TL olduğundan alarm oluşur. İşlemler bölünmüş görünse de alarm tek başına ihlal kanıtı değildir; müşteri profili ve fon kaynağı incelenir.
+
+6. İlgili dokümanlar
+KYC-001, TM-004, SAR-015 ve SAN-014.
+
+DOKÜMAN SONU

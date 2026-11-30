@@ -1,0 +1,40 @@
+ANADOLU UFUK BANKASI A.Ş. (AUB)
+KURGUSAL BANKA İÇ POLİTİKASI — RAG EĞİTİM / TEST VERİSİ
+
+Doküman: Müşteri Şikâyetleri ve Uyuşmazlık Yönetimi Standardı
+Doküman Kodu: COMPLAINT-017
+Sürüm: 1.0 (doküman içindeki özel sürüm hükümleri saklıdır)
+Yürürlük Tarihi: 01.01.2026
+Doküman Sahibi: Müşteri Deneyimi ve Kalite
+Sınıflandırma: Kurum İçi
+Coğrafi bağlam: Türkiye
+Durum: Kurgusal eğitim senaryosu
+
+ÖNEMLİ UYARI
+Bu doküman ve içindeki kurum, politika, eşik, süre, onay matrisi ve senaryolar tamamen kurgusaldır. Gerçek bir banka tarafından yayımlanmamıştır; BDDK, MASAK, TCMB veya başka bir kamu otoritesinin mevzuatı değildir. Gerçek mevzuat tavsiyesi veya hukuki görüş olarak kullanılamaz. Sayısal eşikler yalnızca RAG testinde bilgi getirme, karşılaştırma, tarihsel sürüm ve muhakeme performansını ölçmek için üretilmiştir.
+
+1. Kayıt
+Şikâyet; şube, çağrı merkezi, mobil uygulama, internet şubesi veya yazılı kanaldan alınabilir. Her şikâyete tekil vaka numarası verilir ve konu kategorisi atanır.
+
+2. Yanıt hedefleri
+Basit operasyonel şikâyet: 3 iş günü.
+Kart işlemi itirazı: CARD-016 inceleme takvimi.
+Kredi fiyatlama/ücret şikâyeti: 5 iş günü.
+Veri gizliliği veya güvenlik şikâyeti: aynı gün ilgili kontrol birimine eskalasyon.
+Bunlar kurum içi hedef sürelerdir; yasal cevap sürelerinin yerine geçmez.
+
+3. İnceleme
+Yanıt; müşterinin talebini, incelenen kayıtları, karar gerekçesini ve varsa düzeltici adımı içermelidir. Şikâyeti inceleyen kişi, şikâyete konu işlemi tek başına onaylamış kişi olmamalıdır.
+
+4. Telafi
+Ücret iadesi 1.000 TL'ye kadar birim yöneticisi, 1.001-10.000 TL arası Direktör, 10.000 TL üzeri Operasyon Genel Müdür Yardımcısı onayı gerektirir. Bu limitler iç yetki matrisidir.
+5. Tekrarlayan şikâyet
+Aynı ürün/konu için 30 günde 20 veya daha fazla benzer şikâyet oluşursa kök neden analizi açılır.
+
+6. Senaryo
+Müşteri kredi teklifinde açıklanmayan ücret olduğunu iddia eder. RATE-008'deki teklif ve onay kayıtları incelenir; ücret görünmüyorsa iade ve süreç düzeltmesi değerlendirilir.
+
+7. İlgili dokümanlar
+CARD-016, RATE-008, DATA-009, OPS-018.
+
+DOKÜMAN SONU

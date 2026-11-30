@@ -1,0 +1,36 @@
+ANADOLU UFUK BANKASI A.Ş. (AUB)
+KURGUSAL BANKA İÇ POLİTİKASI — RAG EĞİTİM / TEST VERİSİ
+
+Doküman: Şüpheli Faaliyet Değerlendirme ve Bildirim İç Prosedürü
+Doküman Kodu: SAR-015
+Sürüm: 1.0 (doküman içindeki özel sürüm hükümleri saklıdır)
+Yürürlük Tarihi: 01.01.2026
+Doküman Sahibi: Finansal Suçlarla Mücadele Birimi
+Sınıflandırma: Kurum İçi
+Coğrafi bağlam: Türkiye
+Durum: Kurgusal eğitim senaryosu
+
+ÖNEMLİ UYARI
+Bu doküman ve içindeki kurum, politika, eşik, süre, onay matrisi ve senaryolar tamamen kurgusaldır. Gerçek bir banka tarafından yayımlanmamıştır; BDDK, MASAK, TCMB veya başka bir kamu otoritesinin mevzuatı değildir. Gerçek mevzuat tavsiyesi veya hukuki görüş olarak kullanılamaz. Sayısal eşikler yalnızca RAG testinde bilgi getirme, karşılaştırma, tarihsel sürüm ve muhakeme performansını ölçmek için üretilmiştir.
+
+1. Amaç
+Bu prosedür, çalışanların ve izleme ekiplerinin şüpheli faaliyet göstergelerini değerlendirme, iç eskalasyon ve kayıt süreçlerini belirler. Dış bildirim yükümlülükleri ve süreleri için güncel resmi mevzuat ve Uyum Hukuk görüşü esas alınır; bu dokümandaki süreler dış mevzuat süresi değildir.
+
+2. İç eskalasyon
+Çalışan şüpheli örüntü fark ettiğinde aynı iş günü içinde AML vaka sistemi üzerinden bildirim açar. Kritik riskte derhal Uyum nöbetçisine telefonla bilgi verir.
+Vaka sahibi, alarm verilerini ve müşteri profilini toplar; eksik bilgi varsa ilgili birimden talep eder.
+
+3. Değerlendirme
+Şüphe; işlem tutarı tek başına değil, işlem amacı, müşteri profili, karşı taraf, fon kaynağı, işlem sıklığı ve açıklamanın tutarlılığı üzerinden değerlendirilir.
+İnceleme sonucu: kapatıldı, izlemeye devam, ek belge, işlem kısıtı önerisi veya yetkili dış bildirim değerlendirmesi olarak kaydedilir.
+
+4. Gizlilik
+Müşteriye iç şüphe değerlendirmesi veya dış bildirim yapılıp yapılmadığı açıklanmaz. Bilgi yalnızca görev gereği bilmesi gereken personele verilir.
+
+5. Senaryo
+TM-004 alarmı oluşur ve müşteri işlem amacını belgeyle açıklar. Belge tutarlı ve müşteri profiliyle uyumluysa vaka gerekçeli biçimde kapatılabilir. Alarmın oluşmuş olması otomatik bildirim anlamına gelmez.
+
+6. İlgili dokümanlar
+TM-004, AML-002, CTF-003, DATA-009.
+
+DOKÜMAN SONU

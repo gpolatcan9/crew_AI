@@ -1,0 +1,35 @@
+ANADOLU UFUK BANKASI A.Ş. (AUB)
+KURGUSAL BANKA İÇ POLİTİKASI — RAG EĞİTİM / TEST VERİSİ
+
+Doküman: Faiz, Ücret ve Fiyatlama Uygulama Politikası
+Doküman Kodu: RATE-008
+Sürüm: 1.0 (doküman içindeki özel sürüm hükümleri saklıdır)
+Yürürlük Tarihi: 01.01.2026
+Doküman Sahibi: Finansal Ürünler Direktörlüğü
+Sınıflandırma: Kurum İçi
+Coğrafi bağlam: Türkiye
+Durum: Kurgusal eğitim senaryosu
+
+ÖNEMLİ UYARI
+Bu doküman ve içindeki kurum, politika, eşik, süre, onay matrisi ve senaryolar tamamen kurgusaldır. Gerçek bir banka tarafından yayımlanmamıştır; BDDK, MASAK, TCMB veya başka bir kamu otoritesinin mevzuatı değildir. Gerçek mevzuat tavsiyesi veya hukuki görüş olarak kullanılamaz. Sayısal eşikler yalnızca RAG testinde bilgi getirme, karşılaştırma, tarihsel sürüm ve muhakeme performansını ölçmek için üretilmiştir.
+
+1. Amaç
+AUB ürünlerinde faiz ve ücretlerin teklif, onay ve müşteri bilgilendirme sürecini düzenler.
+
+2. Fiyatlama bileşenleri
+Kredi fiyatı; ürün baz faiz oranı, müşteri risk marjı ve vade katsayısından oluşur. Risk marjı CR-006 risk bandına göre belirlenir: düşük risk +%2, orta risk +%4, yüksek risk +%7 yıllık marj. Bu oranlar örnek kurum içi fiyatlama parametreleridir; piyasa veya mevzuat oranı değildir.
+3. Teklif geçerliliği
+Standart kredi teklifi 5 iş günü geçerlidir. Teklif süresince piyasa baz oranı değişirse, müşteriye yeni teklif sunulmadan eski teklif otomatik değiştirilemez.
+4. Ücretler
+Ücret kalemleri teklif ekranında ayrı gösterilir. Tahsilat öncesinde tutar, hesaplama yöntemi ve iade koşulu müşteriye açıklanır. Onay kaydı olmadan manuel ücret eklenemez.
+5. Erken ödeme
+Erken ödeme talebi alındığında sistem kalan anapara, tahakkuk etmiş faiz ve varsa sözleşmede açıkça belirtilmiş ücretleri ayrı hesaplar. Operasyon görevlisi hesaplama dökümünü müşteriye sunar.
+6. Çelişki çözümü
+Kredi onay tutarı LOAN-007 yetki matrisine; risk marjı CR-006'ya; ücret açıklaması bu dokümana göre belirlenir. Bir belge diğerinin kapsamını genişletmez.
+7. Senaryo
+Orta riskli müşteriye baz oran +%4 risk marjı uygulanır. Teklifin 4. iş gününde baz oran değişse bile mevcut teklif, 5 iş günlük geçerlilik süresi dolana kadar otomatik güncellenmez.
+
+8. İlgili dokümanlar
+CR-006, LOAN-007, COMPLAINT-017.
+
+DOKÜMAN SONU

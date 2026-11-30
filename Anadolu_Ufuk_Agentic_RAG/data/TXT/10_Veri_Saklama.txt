@@ -1,0 +1,42 @@
+ANADOLU UFUK BANKASI A.Ş. (AUB)
+KURGUSAL BANKA İÇ POLİTİKASI — RAG EĞİTİM / TEST VERİSİ
+
+Doküman: Kayıt Saklama, Arşivleme ve İmha Standardı
+Doküman Kodu: DATA-010
+Sürüm: 1.0 (doküman içindeki özel sürüm hükümleri saklıdır)
+Yürürlük Tarihi: 01.01.2026
+Doküman Sahibi: Veri Yönetişimi
+Sınıflandırma: Kurum İçi
+Coğrafi bağlam: Türkiye
+Durum: Kurgusal eğitim senaryosu
+
+ÖNEMLİ UYARI
+Bu doküman ve içindeki kurum, politika, eşik, süre, onay matrisi ve senaryolar tamamen kurgusaldır. Gerçek bir banka tarafından yayımlanmamıştır; BDDK, MASAK, TCMB veya başka bir kamu otoritesinin mevzuatı değildir. Gerçek mevzuat tavsiyesi veya hukuki görüş olarak kullanılamaz. Sayısal eşikler yalnızca RAG testinde bilgi getirme, karşılaştırma, tarihsel sürüm ve muhakeme performansını ölçmek için üretilmiştir.
+
+1. Amaç
+AUB kayıtlarının sınıflandırılması, saklanması, arşivlenmesi ve imhasına ilişkin kurum içi süreleri belirler. Süreler kurgusal iç politika parametreleridir; gerçek mevzuat süreleri değildir.
+
+2. Saklama çizelgesi
+Müşteri kimlik dosyası: ilişkinin sona ermesinden itibaren 10 yıl.
+İşlem kayıtları: işlem tarihinden itibaren 10 yıl.
+Çağrı merkezi ses kayıtları: 3 yıl.
+Kredi başvuru ve karar dosyaları: kredi ilişkisinin sona ermesinden itibaren 10 yıl.
+Siber güvenlik erişim logları: 5 yıl.
+Pazarlama tercih kayıtları: tercih değişikliğinden itibaren 3 yıl.
+
+3. Hukuki muhafaza
+Hukuk birimi dava, soruşturma veya denetim nedeniyle muhafaza kararı verirse ilgili kayıtlar normal imha takviminden çıkarılır. Muhafaza kaldırılmadan silme yapılamaz.
+
+4. İmha
+Süre sonunda veri sahibi birim imha talebi açar. Kayıt sahibi, Hukuk ve Veri Yönetişimi onayları tamamlanır. İmha tutanağı; veri kategorisi, kapsam, tarih, yöntem ve onaylayanları içerir.
+
+5. Çelişki
+DATA-009 erişim ve paylaşım koşullarını, bu belge saklama süresini düzenler. Bir kaydın saklanması, tüm çalışanların o kayda erişebileceği anlamına gelmez.
+
+6. Senaryo
+Müşteri ilişkisi 30.06.2016 tarihinde sona ermiş kimlik dosyası için 30.06.2026 tarihinde imha talebi açılır. Ancak Hukuk biriminin devam eden dava nedeniyle muhafaza kararı varsa kayıt imha edilemez.
+
+7. İlgili dokümanlar
+DATA-009, OPS-018, CYBER-019.
+
+DOKÜMAN SONU

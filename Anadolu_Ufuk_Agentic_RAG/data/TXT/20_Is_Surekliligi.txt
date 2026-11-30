@@ -1,0 +1,42 @@
+ANADOLU UFUK BANKASI A.Ş. (AUB)
+KURGUSAL BANKA İÇ POLİTİKASI — RAG EĞİTİM / TEST VERİSİ
+
+Doküman: İş Sürekliliği ve Felaket Kurtarma Planı
+Doküman Kodu: BCP-020
+Sürüm: 1.0 (doküman içindeki özel sürüm hükümleri saklıdır)
+Yürürlük Tarihi: 01.01.2026
+Doküman Sahibi: Teknoloji ve İş Sürekliliği
+Sınıflandırma: Kurum İçi
+Coğrafi bağlam: Türkiye
+Durum: Kurgusal eğitim senaryosu
+
+ÖNEMLİ UYARI
+Bu doküman ve içindeki kurum, politika, eşik, süre, onay matrisi ve senaryolar tamamen kurgusaldır. Gerçek bir banka tarafından yayımlanmamıştır; BDDK, MASAK, TCMB veya başka bir kamu otoritesinin mevzuatı değildir. Gerçek mevzuat tavsiyesi veya hukuki görüş olarak kullanılamaz. Sayısal eşikler yalnızca RAG testinde bilgi getirme, karşılaştırma, tarihsel sürüm ve muhakeme performansını ölçmek için üretilmiştir.
+
+1. Amaç
+Kritik bankacılık hizmetlerinin kesinti halinde önceliklendirilmiş biçimde sürdürülmesini ve geri yüklenmesini düzenler.
+
+2. Hizmet hedefleri
+Mobil/internet bankacılığı: RTO 2 saat, RPO 15 dakika.
+Kart provizyon: RTO 1 saat, RPO 5 dakika.
+Para transferi çekirdek sistemi: RTO 2 saat, RPO 5 dakika.
+Müşteri çağrı merkezi: RTO 4 saat, RPO 30 dakika.
+RTO hizmetin hedeflenen azami geri dönüş süresidir; RPO kabul edilebilir veri kaybı penceresidir.
+
+3. Aktivasyon
+Kritik hizmet 15 dakikadan uzun süre kullanılamazsa olay yöneticisi etki değerlendirmesi başlatır. 30 dakikayı aşan ve birden fazla kanalı etkileyen kesintide İş Sürekliliği Komitesi aktivasyon kararı verir.
+Siber saldırı şüphesinde sistem geri yüklenmeden önce CYBER-019 kapsamında temiz ortam ve bütünlük kontrolü yapılır.
+
+4. Öncelik
+Önce kart güvenliği ve temel ödeme işlemleri, sonra müşteri erişim kanalları, ardından raporlama ve destek hizmetleri geri yüklenir. Öncelik sırası güvenlik riski ve müşteri etkisi nedeniyle değiştirilebilir; karar kayıt altına alınır.
+
+5. Test
+Kritik sistemler yılda en az bir kez felaket kurtarma testine tabi tutulur. Testte hedefler karşılanmazsa 10 iş günü içinde iyileştirme planı açılır.
+
+6. Senaryo
+Para transferi sistemi 50 dakika devre dışıdır ve siber saldırı şüphesi vardır. Komite aktivasyon değerlendirmesi yapar; geri yükleme öncesinde CYBER-019 temiz ortam ve bütünlük kontrolleri tamamlanır.
+
+7. İlgili dokümanlar
+OPS-018, CYBER-019, WIRE-013, DATA-010.
+
+DOKÜMAN SONU

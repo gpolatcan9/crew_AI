@@ -1,0 +1,38 @@
+ANADOLU UFUK BANKASI A.Ş. (AUB)
+KURGUSAL BANKA İÇ POLİTİKASI — RAG EĞİTİM / TEST VERİSİ
+
+Doküman: Operasyonel Risk, Hata ve Kontrol Yönetimi Politikası
+Doküman Kodu: OPS-018
+Sürüm: 1.0 (doküman içindeki özel sürüm hükümleri saklıdır)
+Yürürlük Tarihi: 01.01.2026
+Doküman Sahibi: Operasyonel Risk Yönetimi
+Sınıflandırma: Kurum İçi
+Coğrafi bağlam: Türkiye
+Durum: Kurgusal eğitim senaryosu
+
+ÖNEMLİ UYARI
+Bu doküman ve içindeki kurum, politika, eşik, süre, onay matrisi ve senaryolar tamamen kurgusaldır. Gerçek bir banka tarafından yayımlanmamıştır; BDDK, MASAK, TCMB veya başka bir kamu otoritesinin mevzuatı değildir. Gerçek mevzuat tavsiyesi veya hukuki görüş olarak kullanılamaz. Sayısal eşikler yalnızca RAG testinde bilgi getirme, karşılaştırma, tarihsel sürüm ve muhakeme performansını ölçmek için üretilmiştir.
+
+1. Risk tanımı
+İnsan, süreç, sistem veya dış olay kaynaklı kayıp ve hizmet kesintisi operasyonel risk olarak kaydedilir.
+
+2. Olay sınıfları
+Düşük: 10.000 TL altı kayıp ve müşteri etkisi yok.
+Orta: 10.000-100.000 TL kayıp veya sınırlı müşteri etkisi.
+Yüksek: 100.000 TL üzeri kayıp, çoklu müşteri etkisi veya kritik hizmet kesintisi.
+Kritik: veri ihlali, geniş çaplı ödeme kesintisi veya yönetimce kritik kabul edilen olay.
+Birden fazla kriter varsa en yüksek sınıf uygulanır.
+
+3. Bildirim ve kök neden
+Çalışan olayı fark ettikten sonra 2 saat içinde yöneticiye bildirir. Yüksek ve kritik olaylar derhal Operasyonel Risk ekibine iletilir. Kök neden analizi 5 iş günü içinde başlatılır.
+
+4. Kontrol ilkeleri
+Kritik finansal işlemlerde hazırlayan-onaylayan ayrılığı uygulanır. Aynı kişi hem ödeme talimatını oluşturup hem onaylayamaz. Kontrol atlaması yalnızca belgeli acil durum ve iki yetkili onayıyla mümkündür; 1 iş günü içinde geriye dönük kontrol yapılır.
+
+5. Senaryo
+Çalışan yanlış alıcıya 120.000 TL transfer yapar. Kayıp tutarı yüksek sınıfı tetikler. Derhal bildirim, geri çağırma girişimi, olay kaydı ve kök neden analizi gerekir.
+
+6. İlgili dokümanlar
+CYBER-019, BCP-020, DATA-009, WIRE-013.
+
+DOKÜMAN SONU

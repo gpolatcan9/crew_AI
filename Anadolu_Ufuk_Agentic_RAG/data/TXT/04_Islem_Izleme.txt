@@ -1,0 +1,41 @@
+ANADOLU UFUK BANKASI A.Ş. (AUB)
+KURGUSAL BANKA İÇ POLİTİKASI — RAG EĞİTİM / TEST VERİSİ
+
+Doküman: İşlem İzleme ve Alarm Yönetimi Standardı
+Doküman Kodu: TM-004
+Sürüm: 1.0 (doküman içindeki özel sürüm hükümleri saklıdır)
+Yürürlük Tarihi: 01.01.2026
+Doküman Sahibi: Finansal Suçlarla Mücadele Birimi
+Sınıflandırma: Kurum İçi
+Coğrafi bağlam: Türkiye
+Durum: Kurgusal eğitim senaryosu
+
+ÖNEMLİ UYARI
+Bu doküman ve içindeki kurum, politika, eşik, süre, onay matrisi ve senaryolar tamamen kurgusaldır. Gerçek bir banka tarafından yayımlanmamıştır; BDDK, MASAK, TCMB veya başka bir kamu otoritesinin mevzuatı değildir. Gerçek mevzuat tavsiyesi veya hukuki görüş olarak kullanılamaz. Sayısal eşikler yalnızca RAG testinde bilgi getirme, karşılaştırma, tarihsel sürüm ve muhakeme performansını ölçmek için üretilmiştir.
+
+1. Amaç
+Bu standart, hesap ve ödeme hareketlerinde olağandışı örüntüleri tespit eden AUB izleme motorunun alarm kurallarını tanımlar.
+
+2. Alarm senaryoları
+A. Hızlı para hareketi: 60 dakika içinde en az 5 gelen transfer ve toplam tutarın 150.000 TL'yi aşması.
+B. Hareketsiz hesaptan ani aktivite: Son 180 gün içinde müşteri kaynaklı işlem yokken 24 saatte 200.000 TL üzeri çıkış.
+C. Parçalı nakit yatırma: 24 saatlik toplam nakit yatırmanın 250.000 TL'yi aşması.
+D. Yeni alıcı riski: Son 30 günde ilk kez tanımlanan alıcıya 100.000 TL üzeri transfer.
+E. Profil sapması: Son 90 günlük ortalama aylık çıkışın 4 katından fazla günlük çıkış.
+
+3. Öncelik ve SLA
+Kritik alarm 4 saat, yüksek alarm 1 iş günü, orta alarm 3 iş günü içinde ilk incelemeye alınır. Süreler kurum içi hizmet hedefidir; yasal bildirim süreleri olarak yorumlanamaz.
+Alarmın kapatılması için işlem amacı, müşteri profili ve destekleyici kanıt birlikte değerlendirilir.
+
+4. Versiyon ve geçiş
+TM-004 v1.0, 01.01.2025-31.12.2025 arasında geçerliydi. Bu sürümde parçalı nakit yatırma eşiği 200.000 TL idi.
+TM-004 v2.0, 01.01.2026 tarihinde yürürlüğe girmiştir. Güncel parçalı nakit alarm eşiği 250.000 TL'dir. 2026 tarihli işlemler için v2.0 uygulanır. 2025 işlemleri geçmişe dönük değerlendirilirken v1.0 kullanılır.
+Diğer eşikler v2.0'da da aynıdır.
+
+5. Senaryo
+Müşteri 2026-03-05 tarihinde üç işlemle toplam 240.000 TL nakit yatırmıştır. Parçalı nakit kuralı bakımından v2.0 eşiği aşılmadığından bu kural tek başına alarm üretmez. Profil sapması veya başka bir kural ayrıca tetiklenebilir.
+
+6. İlgili dokümanlar
+AML-002, SAR-015, FRAUD-005 ve DATA-009.
+
+DOKÜMAN SONU

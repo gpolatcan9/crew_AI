@@ -1,0 +1,38 @@
+ANADOLU UFUK BANKASI A.Ş. (AUB)
+KURGUSAL BANKA İÇ POLİTİKASI — RAG EĞİTİM / TEST VERİSİ
+
+Doküman: Bireysel Kredi Başvuru ve Onay Prosedürü
+Doküman Kodu: LOAN-007
+Sürüm: 1.0 (doküman içindeki özel sürüm hükümleri saklıdır)
+Yürürlük Tarihi: 01.01.2026
+Doküman Sahibi: Kredi Tahsis Direktörlüğü
+Sınıflandırma: Kurum İçi
+Coğrafi bağlam: Türkiye
+Durum: Kurgusal eğitim senaryosu
+
+ÖNEMLİ UYARI
+Bu doküman ve içindeki kurum, politika, eşik, süre, onay matrisi ve senaryolar tamamen kurgusaldır. Gerçek bir banka tarafından yayımlanmamıştır; BDDK, MASAK, TCMB veya başka bir kamu otoritesinin mevzuatı değildir. Gerçek mevzuat tavsiyesi veya hukuki görüş olarak kullanılamaz. Sayısal eşikler yalnızca RAG testinde bilgi getirme, karşılaştırma, tarihsel sürüm ve muhakeme performansını ölçmek için üretilmiştir.
+
+1. Başvuru belgeleri
+Kimlik doğrulaması, gelir kanıtı, mevcut borç bilgisi, iletişim doğrulaması ve talep edilen kredi amacı alınır. Eksik belgeyle nihai onay verilemez.
+
+2. Yetki matrisi
+100.000 TL'ye kadar şube kredi yetkilisi; 100.001-500.000 TL arası Bölge Kredi Müdürü; 500.000 TL üzeri Kredi Tahsis Komitesi onayı gerekir. Aynı müşteri için 30 gün içinde yapılan bağlantılı başvurular toplam limit hesabında birleştirilir.
+Bu limitler AUB iç yetki limitidir; yasal kredi sınırı değildir.
+
+3. Yaş ve vade
+Başvuru tarihinde 18 yaş altındaki kişiler kredi kullanamaz. Kredi vadesi sonunda müşterinin yaşı 75'i aşamaz. 70 yaş üzerindeki müşteriler için gelir sürekliliği ve geri ödeme kaynağı ayrıca belgelenir.
+
+4. Karar
+Kredi kararı CR-006 risk sınıflandırması ve RATE-008 fiyatlama politikasıyla birlikte uygulanır. BDO %65 üzerindeyse standart bireysel kredi reddedilir. BDO %50-%65 aralığındaysa manuel değerlendirme gerekir.
+
+5. Özel durum
+Emekli müşterilerde emekli aylığı gelir kabul edilir; tek başına yaş nedeniyle ret verilemez. Vade sonu yaş kuralı ve ödeme kapasitesi yine uygulanır.
+
+6. Senaryo
+Müşteri 72 yaşında, 24 ay vade talep etmektedir. Vade sonunda 74 yaşında olacağından yaş kuralı bakımından uygundur. Emekli geliri doğrulanmalı ve CR-006 uyarınca BDO hesaplanmalıdır.
+
+7. İlgili dokümanlar
+CR-006, RATE-008, KYC-001 ve DATA-009.
+
+DOKÜMAN SONU

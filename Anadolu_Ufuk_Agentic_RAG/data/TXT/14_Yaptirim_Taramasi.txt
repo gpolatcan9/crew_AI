@@ -1,0 +1,37 @@
+ANADOLU UFUK BANKASI A.Ş. (AUB)
+KURGUSAL BANKA İÇ POLİTİKASI — RAG EĞİTİM / TEST VERİSİ
+
+Doküman: Yaptırım ve Kısıtlı Taraf Tarama Politikası
+Doküman Kodu: SAN-014
+Sürüm: 1.0 (doküman içindeki özel sürüm hükümleri saklıdır)
+Yürürlük Tarihi: 01.01.2026
+Doküman Sahibi: Uyum Direktörlüğü
+Sınıflandırma: Kurum İçi
+Coğrafi bağlam: Türkiye
+Durum: Kurgusal eğitim senaryosu
+
+ÖNEMLİ UYARI
+Bu doküman ve içindeki kurum, politika, eşik, süre, onay matrisi ve senaryolar tamamen kurgusaldır. Gerçek bir banka tarafından yayımlanmamıştır; BDDK, MASAK, TCMB veya başka bir kamu otoritesinin mevzuatı değildir. Gerçek mevzuat tavsiyesi veya hukuki görüş olarak kullanılamaz. Sayısal eşikler yalnızca RAG testinde bilgi getirme, karşılaştırma, tarihsel sürüm ve muhakeme performansını ölçmek için üretilmiştir.
+
+1. Tarama kapsamı
+Müşteri, nihai faydalanıcı, temsilci, gönderici, lehtar ve muhabir banka taranır. Tarama müşteri kabulünde, işlem öncesinde ve günlük portföy taramasında yapılır.
+
+2. Eşleşme iş akışı
+Skor 0,95 ve üzeri: kritik olası eşleşme; işlem bekletilir, Uyum Müdürü incelemesi zorunludur.
+0,80-0,949: yüksek benzerlik; ikinci tanımlayıcılar karşılaştırılır ve işlem bekletilebilir.
+0,80 altı: otomatik temizleme mümkündür; ek risk sinyali varsa manuel inceleme yapılır.
+Skor, nihai hukuki eşleşme kararı değildir.
+
+3. Karar
+İncelemeci ad varyantı, doğum tarihi, ülke, kimlik numarası ve adres gibi alanları karşılaştırır. Gerçek eşleşme veya eşleşme şüphesi sürüyorsa işlem serbest bırakılmaz; Uyum ve Hukuk birimleri değerlendirme yapar. Yanlış pozitif kararı gerekçeli biçimde kaydedilir.
+
+4. Veri kalitesi
+Tarama listesi güncellemesi her gün 02.00'de yapılır. Güncelleme başarısız olursa yeni uluslararası transferler manuel kontrol kuyruğuna alınır; mevcut yerel işlemler risk değerlendirmesine göre devam edebilir.
+
+5. Senaryo
+Lehtar adı listede yer alan isimle aynı, ancak doğum tarihi farklıdır. Skor 0,96 olduğundan işlem bekletilir. Sadece ad eşleşmesine dayanarak gerçek eşleşme ilan edilmez; ek tanımlayıcılar doğrulanır.
+
+6. İlgili dokümanlar
+CTF-003, WIRE-013, KYC-001, AML-002.
+
+DOKÜMAN SONU

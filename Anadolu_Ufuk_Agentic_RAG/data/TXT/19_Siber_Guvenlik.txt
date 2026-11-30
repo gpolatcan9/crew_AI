@@ -1,0 +1,35 @@
+ANADOLU UFUK BANKASI A.Ş. (AUB)
+KURGUSAL BANKA İÇ POLİTİKASI — RAG EĞİTİM / TEST VERİSİ
+
+Doküman: Siber Güvenlik ve Erişim Kontrol Standardı
+Doküman Kodu: CYBER-019
+Sürüm: 1.0 (doküman içindeki özel sürüm hükümleri saklıdır)
+Yürürlük Tarihi: 01.01.2026
+Doküman Sahibi: Bilgi Güvenliği Direktörlüğü
+Sınıflandırma: Kurum İçi
+Coğrafi bağlam: Türkiye
+Durum: Kurgusal eğitim senaryosu
+
+ÖNEMLİ UYARI
+Bu doküman ve içindeki kurum, politika, eşik, süre, onay matrisi ve senaryolar tamamen kurgusaldır. Gerçek bir banka tarafından yayımlanmamıştır; BDDK, MASAK, TCMB veya başka bir kamu otoritesinin mevzuatı değildir. Gerçek mevzuat tavsiyesi veya hukuki görüş olarak kullanılamaz. Sayısal eşikler yalnızca RAG testinde bilgi getirme, karşılaştırma, tarihsel sürüm ve muhakeme performansını ölçmek için üretilmiştir.
+
+1. Kimlik ve erişim
+Tüm çalışan hesaplarında çok faktörlü kimlik doğrulama zorunludur. Ayrıcalıklı hesaplar günlük iş hesabından farklı olmalıdır. Paylaşılan kullanıcı hesabı yasaktır.
+
+2. Parola ve oturum
+Parola en az 14 karakter olmalıdır. Başarısız 5 ardışık girişte hesap 15 dakika kilitlenir. Ayrıcalıklı oturum 15 dakika hareketsizlikte, standart oturum 30 dakika hareketsizlikte kapanır.
+Parola değişimi yalnızca şüpheli ihlal, kimlik bilgisi sızıntısı veya güvenlik yöneticisi talebi halinde zorunlu kılınır.
+
+3. Olay yönetimi
+Kimlik avı bağlantısına tıklama, kötü amaçlı yazılım şüphesi veya yetkisiz erişim fark edildiğinde çalışan 30 dakika içinde Siber Olay Masasına bildirim açar. Cihaz ağdan izole edilir; delil niteliğindeki loglar silinmez.
+
+4. Veri koruma
+Üretim verisi kişisel cihazlara indirilemez. Harici depolama aygıtı varsayılan olarak kapalıdır. İstisna Bilgi Güvenliği Direktörü onayı ve süreli erişim gerektirir.
+
+5. Senaryo
+Çalışan oltalama e-postasındaki bağlantıya tıklar ancak parola girmemiştir. Yine de olayı 30 dakika içinde bildirir; cihaz kontrol edilir ve oturum belirteçleri risk değerlendirmesine alınır.
+
+6. İlgili dokümanlar
+DATA-009, DATA-010, OPS-018, BCP-020.
+
+DOKÜMAN SONU
