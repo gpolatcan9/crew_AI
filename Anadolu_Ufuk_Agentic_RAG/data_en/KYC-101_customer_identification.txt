@@ -1,0 +1,45 @@
+AURORA RIDGE BANK (ARB) - INTERNAL POLICY
+FICTIONAL DOCUMENT - CREATED FOR RAG / AGENTIC AI TRAINING ONLY. NOT REAL REGULATION OR LEGAL ADVICE.
+
+Document: Customer Identification and Onboarding Policy
+Document Code: KYC-101
+Version: 2.0
+Effective Date: 2026-01-01
+Owner: Compliance Department
+
+1. Purpose
+This policy defines how Aurora Ridge Bank identifies and verifies customers before opening an account (Know Your Customer, KYC). No account may be activated until identity verification is complete.
+
+2. Information required from individual customers
+2.1. Full legal name, date of birth, nationality and residential address.
+2.2. A valid government-issued photo ID: passport, national identity card or driver's license.
+2.3. Tax identification number.
+2.4. Occupation, employer name and expected monthly transaction volume.
+2.5. Source of funds for the initial deposit if it exceeds 20,000 USD.
+
+3. Non-resident customers
+3.1. A passport is mandatory; national identity cards are not accepted.
+3.2. Proof of address issued within the last 90 days (utility bill or bank statement).
+3.3. Identity must be verified in person at a branch or through a recorded video call with a KYC officer.
+
+4. Business customers
+4.1. Certificate of incorporation and articles of association.
+4.2. A register of beneficial owners. Every person holding 25% or more of shares or voting rights must be identified like an individual customer.
+4.3. Photo ID and proof of authority for each authorized signatory.
+
+5. Customer risk rating
+5.1. Every customer is rated low, medium or high risk at onboarding.
+5.2. High-risk customers must be approved by a Compliance Manager before activation.
+5.3. Politically exposed persons (PEPs) are always rated high risk. They require approval by a Senior Compliance Officer and documented source of wealth.
+
+6. Periodic review
+High-risk customers are reviewed every 12 months, medium-risk every 24 months and low-risk every 36 months.
+
+7. Incomplete onboarding
+If required documents are not received within 30 days, the onboarding case is closed and any initial deposit is returned to the original source account.
+
+8. Version history
+- Version 1.0 (2025-01-01): Proof of address for non-residents could be up to 180 days old.
+- Version 2.0 (2026-01-01): The proof of address limit was reduced to 90 days. Video verification was added as an alternative to branch visits.
+
+Related documents: AML-201, DATA-510, WIRE-330.

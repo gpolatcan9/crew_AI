@@ -1,0 +1,39 @@
+AURORA RIDGE BANK (ARB) - INTERNAL POLICY
+FICTIONAL DOCUMENT - CREATED FOR RAG / AGENTIC AI TRAINING ONLY. NOT REAL REGULATION OR LEGAL ADVICE.
+
+Document: Customer Data Privacy and Retention Policy
+Document Code: DATA-510
+Version: 1.3
+Effective Date: 2026-02-01
+Owner: Data Protection Office
+
+1. Purpose
+This policy defines how customer data is classified, how long it is kept and how it is deleted.
+
+2. Data classification
+2.1. Public: information approved for publication, such as branch addresses.
+2.2. Internal: internal procedures and training material.
+2.3. Confidential: all customer personal data, account balances and transaction history.
+2.4. Restricted: full card numbers, passwords, authentication secrets and biometric data. Restricted data must be encrypted at rest and in transit.
+
+3. Retention periods
+- Account and transaction records: 7 years after the account is closed.
+- KYC documents: 7 years after the customer relationship ends.
+- Recorded customer calls: 2 years.
+- Marketing consent records: 3 years after consent is withdrawn.
+- CCTV footage in branches: 90 days, unless requested for an investigation.
+
+4. Deletion
+4.1. When the retention period ends, data must be deleted or anonymized within 60 days.
+4.2. A legal hold suspends deletion. The reason for the hold must be recorded and reviewed every 6 months.
+
+5. Customer data requests
+Customer requests to access, correct or delete their data must be answered within 30 calendar days.
+
+6. Data breaches
+Any employee who discovers a possible data breach must report it to the Data Protection Officer (DPO) within 1 hour of discovery.
+
+7. Use of AI tools
+Confidential or Restricted data must never be entered into external AI tools. See AI-900.
+
+Related documents: KYC-101, AI-900.
